@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Hi, I'm Kishor Shelke
 
-<!--
-**Kishor018/Kishor018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I am an aspiring software developer passionate about web and mobile app development. I enjoy learning new technologies and contributing to open source.
 
-Here are some ideas to get you started:
+## 💻 Technical Skills
+- **Languages:** Java, Python, JavaScript, HTML, CSS
+- **Tools & Frameworks:** Android Studio
+- **Database:** MySQL, Firebase
+- **Others:** VS Code, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Notable Projects
+- **Blood Bank App:** Android app to manage blood requests and donors.
+
+## 🏆 Achievements
+- Completed Android Internship (2024)
+- Contributed to Open Source (Keploy Fellowship)
+
+## 🌱 Interests
+- Open Source
+- UI/UX Design
