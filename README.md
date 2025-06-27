@@ -19,4 +19,3 @@ I am an aspiring software developer passionate about web and mobile app developm
 ## 🌱 Interests
 - Open Source
 - UI/UX Design
-
